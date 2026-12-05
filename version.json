@@ -1,0 +1,12 @@
+{
+  "app": "MrOneMailLogin",
+  "version": "1.2.0",
+  "tag": "v1.2.0",
+  "published": "2026-12-05",
+  "installer": "MrOneMailLogin_Setup_1.2.0.exe",
+  "url": "https://github.com/MrOneAIHubx/MrOneMailLogin/releases/download/v1.2.0/MrOneMailLogin_Setup_1.2.0.exe",
+  "sha256": "b161bb77dfbb5673366344ebbddcc266fbdfc0d43341018bb120a5f76a17b3e3",
+  "size": 42535391,
+  "notes": "MrOneMailLogin 1.2.0",
+  "release_page": "https://github.com/MrOneAIHubx/MrOneMailLogin/releases/tag/v1.2.0"
+}
